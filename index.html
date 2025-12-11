@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 25th Birthday Naura Fitri Awwaliyah</title>
+    <!-- Fonts & Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="cake">
+                <div class="candle"></div>
+                <div class="top-layer"></div>
+                <div class="middle-layer"></div>
+                <div class="bottom-layer"></div>
+            </div>
+            <p>Memuat kejutan...</p>
+        </div>
+    </div>
+
+    <!-- YouTube Video Modal -->
+    <div class="youtube-modal" id="youtubeModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h3><i class="fas fa-heart"></i> Video Spesial untuk Naura</h3>
+            
+            <!-- Pilih salah satu: -->
+            
+            
+            
+           
+            
+            <div class="video-link">
+                <p>Tonton video spesial untuk Naura di YouTube:</p>
+                <a href="https://youtu.be/t_BLfnwONTU?si=Cb-8zRpylMit_Q-9" target="_blank" class="youtube-link-btn">
+                    <i class="fab fa-youtube"></i> Buka Video di YouTube
+                </a>
+            </div>
+            
+            
+            <p class="video-message">
+                <i class="fas fa-star"></i> Video ini dipersembahkan khusus untuk Naura Fitri Awwaliyah 
+                di hari ulang tahunnya yang ke-25 <i class="fas fa-star"></i>
+            </p>
+        </div>
+    </div>
+
+    <!-- Audio Player dengan kontrol -->
+    <div class="audio-player" id="audioPlayer">
+        <div class="audio-info">
+            <i class="fas fa-music"></i>
+            <span class="song-title">Lagu Untuk Naura</span>
+        </div>
+        <div class="audio-controls">
+            <button class="audio-btn" id="prevBtn" title="Lagu Sebelumnya">
+                <i class="fas fa-backward"></i>
+            </button>
+            <button class="audio-btn play-btn" id="playPauseBtn" title="Play/Pause">
+                <i class="fas fa-play" id="playIcon"></i>
+                <i class="fas fa-pause" id="pauseIcon" style="display: none;"></i>
+            </button>
+            <button class="audio-btn" id="nextBtn" title="Lagu Selanjutnya">
+                <i class="fas fa-forward"></i>
+            </button>
+            <button class="audio-btn" id="videoBtn" title="Buka Video Spesial">
+                <i class="fab fa-youtube"></i>
+            </button>
+            <button class="audio-btn volume-btn" id="volumeBtn" title="Volume">
+                <i class="fas fa-volume-up" id="volumeIcon"></i>
+            </button>
+            <div class="volume-slider-container">
+                <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50" title="Volume">
+            </div>
+        </div>
+        <div class="audio-progress">
+            <div class="progress-bar" id="progressBar"></div>
+            <div class="progress-time">
+                <span id="currentTime">0:00</span> / <span id="totalTime">0:00</span>
+            </div>
+        </div>
+        <button class="audio-close" id="closePlayer" title="Sembunyikan">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Audio Toggle Button (untuk membuka player) -->
+    <button class="audio-toggle" id="audioToggle" title="Buka Musik">
+        <i class="fas fa-music"></i>
+        <span class="audio-pulse"></span>
+    </button>
+
+    <!-- Tombol untuk Video Spesial (opsional, di samping audio toggle) -->
+    <button class="video-toggle" id="videoToggle" title="Buka Video Spesial">
+        <i class="fab fa-youtube"></i>
+    </button>
+
+    <!-- Multiple Audio Elements -->
+    <audio id="birthdaySong1" preload="auto">
+        <source src="naura-1.mp4" type="audio/mpeg">
+        Browser Anda tidak mendukung audio.
+    </audio>
+    
+    <audio id="birthdaySong2" preload="metadata">
+        <source src="Monokrom - Tulus.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="romanticSong" preload="metadata">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-you-are-my-love-1449.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Tambahkan audio custom Anda di sini -->
+    <!--
+    <audio id="customSong1" preload="metadata">
+        <source src="lagu-custom-1.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="customSong2" preload="metadata">
+        <source src="lagu-custom-2.mp3" type="audio/mpeg">
+    </audio>
+    -->
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">Naura<span>25</span></a>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang Naura</a></li>
+                    <li><a href="#gallery">Galeri</a></li>
+                    <li><a href="#wishes">Ucapan</a></li>
+                    <li><a href="#messages">Pesan</a></li>
+                </ul>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h3 class="subtitle">Selamat Ulang Tahun yang ke</h3>
+                    <h1 class="title">25</h1>
+                    <h2 class="name">Naura Fitri Awwaliyah</h2>
+                    <p class="date">12 Desember 2025</p>
+                    <p class="greeting">Semoga di usia yang baru ini, kamu semakin bahagia, sehat, dan semua impianmu terkabul. Terima kasih telah menjadi cahaya dalam hidupku.</p>
+                    <div class="hero-buttons">
+                        <a href="#wishes" class="btn-primary">Lihat Ucapan</a>
+                        <a href="#messages" class="btn-secondary">Tulis Pesan</a>
+                        <!-- Tambahkan tombol video di hero section -->
+                        <button class="btn-video" id="heroVideoBtn">
+                            <i class="fab fa-youtube"></i> Tonton Video
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="main-image">
+                            <div class="photo-container">
+                                <img src="Naura 5.jpg" alt="Naura Fitri Awwaliyah" class="hero-photo">
+                                <div class="photo-overlay"></div>
+                                <div class="photo-content">
+                                    <i class="fas fa-heart"></i>
+                                    <h3>Naura Fitri Awwaliyah</h3>
+                                    <p>25th Birthday</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-element el1">🎂</div>
+                            <div class="floating-element el2">🎀</div>
+                            <div class="floating-element el3">🌸</div>
+                            <div class="floating-element el4">💖</div>
+                            <div class="floating-element el5">✨</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang <span>Naura</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-frame">
+                        <div class="about-photo-container">
+                            <img src="Naura 6.jpg" alt="Naura Fitri Awwaliyah" class="about-photo">
+                            <div class="photo-frame"></div>
+                            <div class="photo-corner tl"></div>
+                            <div class="photo-corner tr"></div>
+                            <div class="photo-corner bl"></div>
+                            <div class="photo-corner br"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Naura Fitri Awwaliyah</h3>
+                    <p class="age">25 Tahun • Lahir 12 Desember 2000</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Kepribadian</h4>
+                                <p>Perempuan yang penuh kasih, ceria, dan selalu membawa kebahagiaan bagi orang di sekitarnya.</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-gem"></i>
+                            <div>
+                                <h4>Keunikan</h4>
+                                <p>Memiliki senyuman yang menawan dan hati yang tulus. Selalu bersemangat dalam mengejar impian.</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-moon"></i>
+                            <div>
+                                <h4>Harapan di Usia 25</h4>
+                                <p>Semoga di usia seperempat abad ini, semua impian dan cita-citanya semakin dekat dengan kenyataan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Kehadiranmu seperti bunga yang selalu mekar, menyebarkan keharuman dan keindahan di setiap langkah kehidupan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeri <span>Kenangan</span></h2>
+            <p class="section-subtitle">Momen-momen indah yang layak dikenang</p>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <div class="polaroid-frame">
+                            <img src="Naura 4.jpg" alt="Momen Bahagia Naura" class="gallery-photo">
+                            <div class="polaroid-label">Princess Naura</div>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">Senyuman yang menyinari hari</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <div class="polaroid-frame">
+                            <img src="Naura 11.jpg" alt="Kebersamaan dengan Naura" class="gallery-photo">
+                            <div class="polaroid-label">Kebersamaan</div>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">Saat-saat berharga bersama</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section id="wishes" class="wishes">
+        <div class="container">
+            <h2 class="section-title">Ucapan <span>Selamat</span></h2>
+            <p class="section-subtitle">Kirimkan ucapan terbaikmu untuk Naura di hari spesialnya</p>
+            <div class="wishes-container">
+                <div class="wish-card">
+                    <div class="wish-header">
+                        <div class="sender">Dari Pacarmu</div>
+                        <div class="date">12 Des 2025</div>
+                    </div>
+                    <div class="wish-content">
+                        <p>Selamat ulang tahun sayangku! Di usia 25 ini, semoga kamu semakin cantik, sehat, dan semua impianmu terwujud. Aku bersyukur setiap hari karena memiliki kamu dalam hidupku. Love you always! 💖</p>
+                    </div>
+                    <div class="wish-footer">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-header">
+                        <div class="sender">Keluarga</div>
+                        <div class="date">12 Des 2025</div>
+                    </div>
+                    <div class="wish-content">
+                        <p>Selamat ulang tahun Nak! Semoga di usia 25 ini kamu semakin sukses, bahagia, dan diberkahi selalu. Kami sayang kamu!</p>
+                    </div>
+                    <div class="wish-footer">
+                        <i class="fas fa-home"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="messages" class="messages">
+        <div class="container">
+            <h2 class="section-title">Kirim <span>Pesan</span></h2>
+            <p class="section-subtitle">Tulis pesan spesialmu untuk Naura di hari ulang tahunnya</p>
+            
+            <form id="messageForm" class="message-form">
+                <div class="form-group">
+                    <label for="name">Nama Anda</label>
+                    <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="form-group">
+                    <label for="relationship">Hubungan dengan Naura</label>
+                    <select id="relationship" required>
+                        <option value="" disabled selected>Pilih hubungan</option>
+                        <option value="family">Keluarga</option>
+                        <option value="friend">Teman</option>
+                        <option value="colleague">Rekan Kerja</option>
+                        <option value="other">Lainnya</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan untuk Naura</label>
+                    <textarea id="message" rows="5" placeholder="Tulis pesan ucapan selamat untuk Naura..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> Kirim Pesan
+                </button>
+            </form>
+            
+            <div class="messages-preview">
+                <h3>Pesan yang Telah Dikirim</h3>
+                <div id="messagesList" class="messages-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Naura<span>25</span></div>
+                <p class="footer-text">Website ini dibuat dengan penuh cinta untuk merayakan ulang tahun ke-25 Naura Fitri Awwaliyah</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="copyright">© 2025 Happy Birthday Naura. All rights reserved.</p>
+                <div class="footer-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notifikasi Container -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts"></div>
+    
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
